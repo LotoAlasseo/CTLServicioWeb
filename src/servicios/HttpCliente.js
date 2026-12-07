@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-axios.defaults.baseURL = 'https://ctlservicio.azurewebsites.net/api';
+axios.defaults.baseURL = 'http://192.168.1.9/api';
 
 axios.interceptors.request.use((config) => {
 
